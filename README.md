@@ -40,8 +40,9 @@ Visualizations created using Matplotlib and Seaborn include:
 ## Project Structure
 ```text
 IPL-Data-Analysis/
-|deliveries.csv
-|matches.csv
+├── Data/
+│   ├── matches.csv
+│   └── deliveries.csv
 ├── IPL_Analysis.ipynb
 ├── README.md
 └── requirements.txt
